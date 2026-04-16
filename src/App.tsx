@@ -240,8 +240,8 @@ function App() {
               <li><a href="#skills">Capabilities</a></li>
             </ul>
             <div style={{ display: 'flex', gap: '20px' }}>
-              <a href="mailto:nguyemiq@iu.edu" style={{ color: 'white' }}><Globe size={18} /></a>
-              <a href="https://linkedin.com/in/minh-nguyen-q" style={{ color: 'white' }}><Globe size={18} /></a>
+              <a href="mailto:nguyemiq@iu.edu" style={{ color: 'var(--text-main)' }}><Globe size={18} /></a>
+              <a href="https://linkedin.com/in/minh-nguyen-q" style={{ color: 'var(--text-main)' }}><Globe size={18} /></a>
             </div>
           </nav>
 
@@ -260,7 +260,7 @@ function App() {
                 </h1>
                 
                 <p style={{ fontSize: '1.2rem', color: 'var(--text-muted)', marginBottom: '50px', maxWidth: '600px', fontWeight: 300, lineHeight: '2' }}>
-                  Business strategy and analytics student focused on <span style={{ color: 'white' }}>information systems</span>, <span style={{ color: 'white' }}>market research</span>, and <span style={{ color: 'white' }}>data-driven decision support</span>.
+                  Business strategy and analytics student focused on <span style={{ color: 'var(--text-main)' }}>information systems</span>, <span style={{ color: 'var(--text-main)' }}>market research</span>, and <span style={{ color: 'var(--text-main)' }}>data-driven decision support</span>.
                 </p>
 
                 <div style={{ display: 'flex', gap: '30px' }}>
@@ -274,7 +274,7 @@ function App() {
                   <motion.button 
                     whileHover={{ scale: 1.02, background: 'rgba(255,255,255,0.05)' }}
                     whileTap={{ scale: 0.98 }}
-                    style={{ background: 'transparent', padding: '18px 40px', border: '1px solid var(--glass-border)', color: 'white', fontWeight: 700, fontSize: '0.9rem', letterSpacing: '1px', textTransform: 'uppercase', cursor: 'pointer' }}
+                    style={{ background: 'transparent', padding: '18px 40px', border: '1px solid var(--glass-border)', color: 'var(--text-main)', fontWeight: 700, fontSize: '0.9rem', letterSpacing: '1px', textTransform: 'uppercase', cursor: 'pointer' }}
                   >
                     Download Resume
                   </motion.button>
@@ -416,11 +416,11 @@ function App() {
                   Current Address: 501 N. Sunrise Drive, Bloomington, IN 47406-7506.
                 </p>
                 <div className="contact-info" style={{ display: 'flex', justifyContent: 'center', gap: '40px' }}>
-                  <a href="mailto:nguyemiq@iu.edu" style={{ color: 'white', textDecoration: 'none', display: 'flex', alignItems: 'center', gap: '10px', fontSize: '1.2rem', fontWeight: 600 }}>
+                  <a href="mailto:nguyemiq@iu.edu" style={{ color: 'var(--text-main)', textDecoration: 'none', display: 'flex', alignItems: 'center', gap: '10px', fontSize: '1.2rem', fontWeight: 600 }}>
                     <Globe size={20} color="var(--accent-primary)" /> nguyemiq@iu.edu
                   </a>
                   <span style={{ color: 'var(--glass-border)' }}>|</span>
-                  <a href="tel:+18126713624" style={{ color: 'white', textDecoration: 'none', display: 'flex', alignItems: 'center', gap: '10px', fontSize: '1.2rem', fontWeight: 600 }}>
+                  <a href="tel:+18126713624" style={{ color: 'var(--text-main)', textDecoration: 'none', display: 'flex', alignItems: 'center', gap: '10px', fontSize: '1.2rem', fontWeight: 600 }}>
                     <Phone size={20} color="var(--accent-primary)" /> (812) 671-3624
                   </a>
                 </div>
