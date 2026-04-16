@@ -11,32 +11,32 @@ import {
   X
 } from 'lucide-react';
 
-import profileImg from './assets/hero.png';
+import profileImg from './assets/679703b1-d0b7-4553-97be-029978b14e35.jpeg';
 import './index.css';
 
 const questions = [
   { 
-    q: "What is your investment thesis?", 
-    a: "I focus on value-driven investment analysis, primarily using DCF and comparable company analysis to identify margin of safety in large-cap equities." 
+    q: "What are you studying at Indiana University?", 
+    a: "I am pursuing a B.S. in Business at the Kelley School of Business with majors in Information Systems and Business Analytics, plus a minor in Political Science. My current GPA is 3.82/4.00." 
   },
   { 
-    q: "Tell me about your valuation project.", 
-    a: "I built an integrated real estate financial model for a $100M+ portfolio, projecting 10-year DCF cash flows and analyzing cap rate sensitivities." 
+    q: "What experience do you have in strategy and research?", 
+    a: "I have worked across business strategy, fintech market research, and national energy strategy projects. I focus on translating data and market insights into practical strategic recommendations." 
   },
   { 
-    q: "Are you looking for IB internships?", 
-    a: "Yes, I am currently seeking opportunities in Investment Banking and Corporate Finance where I can contribute to high-impact transaction teams." 
+    q: "What projects are you most proud of?", 
+    a: "I have led analysis on Blackstone's real estate portfolio and conducted valuation research on Goldman Sachs. These projects strengthened my skills in benchmarking, valuation logic, and strategic business analysis." 
   },
   { 
-    q: "What technical skills do you have?", 
-    a: "I am proficient in 3-statement modeling, DCF, LBO basics, and advanced Excel (Pivots, VLOOKUP). I also have basic Python skills for data analysis." 
+    q: "What are your core skills?", 
+    a: "My strengths include financial analysis, market research, business strategy, Excel-based modeling, Power BI dashboarding, and customer discovery for product strategy." 
   }
 ];
 
 const ChatBot = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [messages, setMessages] = useState([
-    { text: "Hello! I'm Minh's Virtual Assistant. How can I help you learn more about his finance background today?", sender: 'bot' }
+    { text: "Hello! I'm Minh Nguyen's virtual assistant. Ask me about his education, strategy experience, projects, or leadership work.", sender: 'bot' }
   ]);
   const [isTyping, setIsTyping] = useState(false);
 
@@ -71,7 +71,7 @@ const ChatBot = () => {
           >
             <div className="chat-window">
               <div className="chat-header">
-                <h4>Finance Assistant</h4>
+                <h4>Profile Assistant</h4>
                 <div style={{ width: '8px', height: '8px', background: '#22c55e', borderRadius: '50%' }} />
               </div>
               <div className="chat-body">
@@ -129,7 +129,7 @@ const LoadingScreen = () => {
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
       >
-        M. PHAM
+        M. NGUYEN
       </motion.div>
       <div className="loader-bar-bg">
         <motion.div 
@@ -231,7 +231,7 @@ function App() {
         >
           <nav>
             <div style={{ display: 'flex', alignItems: 'center', gap: '15px' }}>
-              <span className="serif" style={{ fontWeight: 700, fontSize: '1.5rem', letterSpacing: '-1px' }}>M. PHAM</span>
+              <span className="serif" style={{ fontWeight: 700, fontSize: '1.5rem', letterSpacing: '-1px' }}>M. NGUYEN</span>
             </div>
             <ul className="nav-links">
               <li><a href="#about">About</a></li>
@@ -240,8 +240,8 @@ function App() {
               <li><a href="#skills">Capabilities</a></li>
             </ul>
             <div style={{ display: 'flex', gap: '20px' }}>
-              <a href="mailto:np66@fordham.edu" style={{ color: 'white' }}><Globe size={18} /></a>
-              <a href="#" style={{ color: 'white' }}><Globe size={18} /></a>
+              <a href="mailto:nguyemiq@iu.edu" style={{ color: 'white' }}><Globe size={18} /></a>
+              <a href="https://linkedin.com/in/minh-nguyen-q" style={{ color: 'white' }}><Globe size={18} /></a>
             </div>
           </nav>
 
@@ -253,15 +253,14 @@ function App() {
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ duration: 1, delay: 0.2 }}
               >
-                <span className="hero-subtitle">Fordham University • Finance</span>
+                <span className="hero-subtitle">Indiana University • Kelley School of Business</span>
                 <h1 className="hero-title">
-                  Nguyen Trong <br />
-                  <span className="gradient-text">Minh Pham</span>
+                  Minh <br />
+                  <span className="gradient-text">Nguyen</span>
                 </h1>
                 
                 <p style={{ fontSize: '1.2rem', color: 'var(--text-muted)', marginBottom: '50px', maxWidth: '600px', fontWeight: 300, lineHeight: '2' }}>
-                  Strategic analyst focused on <span style={{ color: 'white' }}>Investment Banking</span> and <span style={{ color: 'white' }}>Capital Markets</span>. 
-                  Leveraging rigorous financial modeling to drive value in high-stakes environments.
+                  Business strategy and analytics student focused on <span style={{ color: 'white' }}>information systems</span>, <span style={{ color: 'white' }}>market research</span>, and <span style={{ color: 'white' }}>data-driven decision support</span>.
                 </p>
 
                 <div style={{ display: 'flex', gap: '30px' }}>
@@ -270,14 +269,14 @@ function App() {
                     whileTap={{ scale: 0.98 }}
                     style={{ background: 'var(--accent-primary)', color: 'black', padding: '18px 40px', border: 'none', fontWeight: 700, fontSize: '0.9rem', letterSpacing: '1px', textTransform: 'uppercase', cursor: 'pointer' }}
                   >
-                    View Portfolio
+                    View Experience
                   </motion.button>
                   <motion.button 
                     whileHover={{ scale: 1.02, background: 'rgba(255,255,255,0.05)' }}
                     whileTap={{ scale: 0.98 }}
                     style={{ background: 'transparent', padding: '18px 40px', border: '1px solid var(--glass-border)', color: 'white', fontWeight: 700, fontSize: '0.9rem', letterSpacing: '1px', textTransform: 'uppercase', cursor: 'pointer' }}
                   >
-                    Download CV
+                    Download Resume
                   </motion.button>
                 </div>
               </motion.div>
@@ -289,8 +288,8 @@ function App() {
                 transition={{ duration: 1.5, delay: 0.4 }}
               >
                 <div className="main-img-wrapper">
-                  <div className="photo-badge">GPA 3.9 / 4.0</div>
-                  <img src={profileImg} alt="Minh Pham" className="main-img" />
+                  <div className="photo-badge">GPA 3.82 / 4.00</div>
+                  <img src={profileImg} alt="Minh Nguyen" className="main-img" />
                 </div>
               </motion.div>
             </section>
@@ -300,18 +299,18 @@ function App() {
                 <div>
                   <h2 className="section-title">The Foundation</h2>
                   <p style={{ color: 'var(--text-muted)', fontSize: '1.1rem', lineHeight: '2', marginBottom: '30px' }}>
-                    My journey into finance was sparked by the 2008 financial crisis—a pivotal moment that revealed the complexities of global systems and the critical importance of capital allocation.
+                    I am an undergraduate at Indiana University, Kelley School of Business, building a foundation across Information Systems, Business Analytics, and Political Science.
                   </p>
                   <p style={{ color: 'var(--text-muted)', fontSize: '1.1rem', lineHeight: '2' }}>
-                    Today, I combine technical proficiency in 3-statement modeling and DCF valuation with a strategic mindset developed through auditing and equity research. I am driven by the intersection of rigorous data analysis and high-impact decision making.
+                    My work spans strategy, market research, and product discovery across fintech, energy policy, and digital growth initiatives. I enjoy turning complex data into practical recommendations for teams and stakeholders.
                   </p>
                 </div>
                 <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '30px' }}>
                   {[
-                    { icon: TrendingUp, label: 'Modeling', val: 'DCF / LBO' },
-                    { icon: BarChart3, label: 'Analytics', val: 'Equity Research' },
-                    { icon: PieChart, label: 'Assets', val: 'Multi-Family/Real Estate' },
-                    { icon: Globe, label: 'Markets', val: 'Global Macros' }
+                    { icon: TrendingUp, label: 'Education', val: 'Kelley Business' },
+                    { icon: BarChart3, label: 'Analytics', val: 'Power BI / Excel' },
+                    { icon: PieChart, label: 'Research', val: 'Fintech / Energy' },
+                    { icon: Globe, label: 'Focus', val: 'Strategy & Product' }
                   ].map((item, i) => (
                     <div key={i} className="crystal-panel" style={{ padding: '30px', textAlign: 'center' }}>
                       <item.icon size={24} color="var(--accent-primary)" style={{ marginBottom: '15px' }} />
@@ -324,55 +323,53 @@ function App() {
             </section>
 
             <section id="experience">
-              <h2 className="section-title">Professional Tenure</h2>
+              <h2 className="section-title">Work Experience</h2>
               <div style={{ marginTop: '40px' }}>
                 <ExperienceCard 
-                  company="FinBudAI"
-                  role="Financial Analyst Intern"
-                  location="Chicago, IL"
-                  date="Aug 2025 — Present"
+                  company="TMT Vietnam Group"
+                  role="Business Strategy Associate"
+                  location="Remote"
+                  date="Sep 2025 — Present"
                   descs={[
-                    "Performed equity valuation on Tesla, Goldman Sachs, and Blackstone using DCF and Comps.",
-                    "Analyzed 10+ macroeconomic indicators identifying key valuation drivers.",
-                    "Produced data-driven investment pitch decks influencing internal portfolio strategy."
+                    "Conducted digital growth and performance analysis for the corporate platform, identifying key traffic drivers and implementing strategy adjustments that increased organic traffic 155%.",
+                    "Led operational improvements across the company website, resolving 8 platform performance issues and improving user conversion flow and digital engagement."
                   ]}
                 />
                 <ExperienceCard 
-                  company="Capital Auditing Consultancy (CACC)"
-                  role="Accounting Intern"
+                  company="FinBud AI"
+                  role="Market Research Analyst"
+                  location="Chicago"
+                  date="Jan 2024 — Present"
+                  descs={[
+                    "Conducted fintech market research across 15+ personal finance and investing apps, analyzing user behavior, feature sets, and pricing models to inform FinBud's product positioning and growth strategy.",
+                    "Evaluated 3 core product lines including AI financial assistant, stock analysis tools, and investment education modules by benchmarking 10+ fintech competitors, identifying key opportunities to improve user onboarding and financial decision support."
+                  ]}
+                />
+                <ExperienceCard 
+                  company="Institute of Energy"
+                  role="Energy Strategy Research Analyst"
                   location="Hanoi, Vietnam"
-                  date="May 2024 — June 2024"
+                  date="Jul 2024 — Sep 2024"
                   descs={[
-                    "Supported audit procedures across 10+ client engagements including data validation.",
-                    "Reconciled 500+ financial data entries improving reporting reliability.",
-                    "Verified compliance with international accounting standards."
-                  ]}
-                />
-                <ExperienceCard 
-                  company="ASEAN Fintech Research"
-                  role="Finance Research Assistant"
-                  location="ResearchGate / SSRN"
-                  date="Sep 2024 — Dec 2024"
-                  descs={[
-                    "Analyzed 20+ academic papers on fintech adoption across ASEAN markets.",
-                    "Identified positive correlation between financial literacy and fintech usage."
+                    "Analyzed EVN generation data and national energy statistics to identify structural trends in Vietnam's power sector, producing a 32-page strategic report informing long-term thermal and nuclear energy planning.",
+                    "Synthesized insights from 20+ government and industry publications into policy briefs supporting strategic discussions on energy transition, investment priorities, and national power development strategy."
                   ]}
                 />
               </div>
             </section>
 
             <section id="projects">
-              <h2 className="section-title">Strategic Projects</h2>
+              <h2 className="section-title">Projects</h2>
               <div className="project-grid">
                 <ProjectCard 
-                  badge="Real Estate Private Equity"
-                  title="BlackStone Portfolio Valuation"
-                  description="Built an integrated financial model for a $100M+ multi-family portfolio (567 units), projecting 10-year DCF cash flows and analyzing cap rate sensitivities."
+                  badge="Real Estate Analysis"
+                  title="Blackstone Real Estate Portfolio Analysis"
+                  description="Analyzed approximately 15 multifamily assets within an approximately $2.3B portfolio, evaluating occupancy trends, rent growth (approximately 6-8% YoY), and NOI drivers across major U.S. housing markets. Benchmarked performance against public REIT peers to identify key valuation and return drivers."
                 />
                 <ProjectCard 
                   badge="Equity Research"
-                  title="AMD Financial Analysis"
-                  description="Conducted 3-statement analysis identifying 12.3% QoQ growth and operating income expansion. Synthesized SWOT and regulatory risks into a thesis."
+                  title="Goldman Sachs Valuation Analysis"
+                  description="Conducted equity research on Goldman Sachs, analyzing approximately $45B in annual revenue across investment banking, trading, and asset management segments, and developed strategic recommendations through business case and stakeholder-oriented analysis."
                 />
               </div>
             </section>
@@ -381,31 +378,31 @@ function App() {
               <h2 className="section-title">Capabilities</h2>
               <div className="skills-container">
                 <div className="skill-category">
-                  <h4>Valuation & Analysis</h4>
+                  <h4>Business & Financial Analysis</h4>
                   <ul className="skill-list">
-                    <li>DCF / LBO Modeling</li>
-                    <li>Trading Comparables</li>
-                    <li>Statement Consolidation</li>
-                    <li>Ratio & Margin Analysis</li>
-                    <li>Equity Research</li>
+                    <li>Financial Analysis</li>
+                    <li>Market Research</li>
+                    <li>Business Strategy</li>
+                    <li>Financial Modeling in Excel</li>
+                    <li>Valuation Frameworks</li>
                   </ul>
                 </div>
                 <div className="skill-category">
-                  <h4>Technical Stack</h4>
+                  <h4>Data & Product Strategy</h4>
                   <ul className="skill-list">
-                    <li>Expert Excel (VLOOKUP, Pivots)</li>
-                    <li>Advanced PowerPoint (Pitch Decks)</li>
-                    <li>Python (NumPy, Pandas)</li>
-                    <li>Financial Data Structuring</li>
+                    <li>Data Analytics</li>
+                    <li>Power BI Dashboarding</li>
+                    <li>Structured Problem Solving</li>
+                    <li>Insight Synthesis for Decision Support</li>
                   </ul>
                 </div>
                 <div className="skill-category">
-                  <h4>Leadership</h4>
+                  <h4>Leadership & Involvement</h4>
                   <ul className="skill-list">
-                    <li>Fordham Alternative Investment Club</li>
-                    <li>Global Markets Student Organization</li>
-                    <li>Public Speaking & Presentation</li>
-                    <li>Multi-Cultural Team Collaboration</li>
+                    <li>Rem on Campus - Strategist</li>
+                    <li>IU Innovates - Incubator</li>
+                    <li>Customer Discovery Research</li>
+                    <li>Cross-Functional Stakeholder Alignment</li>
                   </ul>
                 </div>
               </div>
@@ -416,22 +413,22 @@ function App() {
                 <span className="hero-subtitle">Available for Opportunities</span>
                 <h2 style={{ fontSize: '4rem', marginBottom: '30px' }}>Let's Connect.</h2>
                 <p style={{ color: 'var(--text-muted)', maxWidth: '600px', margin: '0 auto 50px auto' }}>
-                  Currently seeking opportunities in Investment Banking and Corporate Finance where I can contribute to high-impact transactions.
+                  Current Address: 501 N. Sunrise Drive, Bloomington, IN 47406-7506.
                 </p>
                 <div className="contact-info" style={{ display: 'flex', justifyContent: 'center', gap: '40px' }}>
-                  <a href="mailto:np66@fordham.edu" style={{ color: 'white', textDecoration: 'none', display: 'flex', alignItems: 'center', gap: '10px', fontSize: '1.2rem', fontWeight: 600 }}>
-                    <Globe size={20} color="var(--accent-primary)" /> np66@fordham.edu
+                  <a href="mailto:nguyemiq@iu.edu" style={{ color: 'white', textDecoration: 'none', display: 'flex', alignItems: 'center', gap: '10px', fontSize: '1.2rem', fontWeight: 600 }}>
+                    <Globe size={20} color="var(--accent-primary)" /> nguyemiq@iu.edu
                   </a>
                   <span style={{ color: 'var(--glass-border)' }}>|</span>
-                  <a href="tel:+13474316033" style={{ color: 'white', textDecoration: 'none', display: 'flex', alignItems: 'center', gap: '10px', fontSize: '1.2rem', fontWeight: 600 }}>
-                    <Phone size={20} color="var(--accent-primary)" /> +1 (347) 431-6033
+                  <a href="tel:+18126713624" style={{ color: 'white', textDecoration: 'none', display: 'flex', alignItems: 'center', gap: '10px', fontSize: '1.2rem', fontWeight: 600 }}>
+                    <Phone size={20} color="var(--accent-primary)" /> (812) 671-3624
                   </a>
                 </div>
               </div>
             </section>
             
             <footer style={{ padding: '50px', textAlign: 'center', color: 'var(--text-muted)', fontSize: '0.8rem', letterSpacing: '2px', textTransform: 'uppercase' }}>
-              © 2026 NGUYEN TRONG MINH PHAM • FORDHAM UNIVERSITY
+              © 2026 MINH NGUYEN • INDIANA UNIVERSITY
             </footer>
           </main>
           
